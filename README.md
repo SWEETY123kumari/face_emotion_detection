@@ -55,10 +55,6 @@ Install the required environment dependencies directly via pip:
 If you have the dataset configured under a local folder structured as dataset/train and dataset/test, you can retrain the network using:
                      python model_train.py
 
-
-
-https://github.com/user-attachments/assets/c72cf719-4f2d-4a06-8dae-30214be24694
-
 * **Run Live Detection**
 To launch your webcam and start detecting emotions instantly, execute:
                      python detect_emotion.py
