@@ -12,8 +12,9 @@ An end-to-end computer vision and deep learning project that detects human facia
 
 ---
 
-## 📽️ Project Demonstration
+## 📽️ Project Demo
 
+https://github.com/user-attachments/assets/971d56e7-4cf9-4b7e-8804-6eefebe5c7fe
 
 
 ---
@@ -46,22 +47,22 @@ cd face_emotion_detection
 
 ---
 
-## Install Required Packages
+* **Install Required Packages**
 Install the required environment dependencies directly via pip:
 * pip install tensorflow opencv-python numpy
-* 
+  
+* **Model Training**
+If you have the dataset configured under a local folder structured as dataset/train and dataset/test, you can retrain the network using:
+                     python model_train.py
 
-## Model Training (Optional)
- If you have the dataset configured under a local folder structured as dataset/train and dataset/test, you can retrain the network using:
- * python model_train.py
 
- * 
-## Run Live Detection
+
+https://github.com/user-attachments/assets/c72cf719-4f2d-4a06-8dae-30214be24694
+
+* **Run Live Detection**
 To launch your webcam and start detecting emotions instantly, execute:
-* python detect_emotion.py
+                     python detect_emotion.py
 
-* **Controls:
-
-** Press q while focusing on the video window to safely close the camera stream and terminate the script.
+* **Controls:** Press q while focusing on the video window to safely close the camera stream and terminate the script.
 
   
